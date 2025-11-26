@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>p5.js 작품 모음</title>
+    <style>
+        /* 화면 전체 꽉 채우기 & 스크롤 없애기 */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden; /* 전체 페이지 스크롤 제거 */
+        }
+
+        /* 2x2 그리드 레이아웃 */
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* 가로 50%씩 2개 */
+            grid-template-rows: 1fr 1fr;    /* 세로 50%씩 2개 */
+            height: 100vh;                  /* 화면 전체 높이 사용 */
+            width: 100vw;                   /* 화면 전체 너비 사용 */
+        }
+
+        /* 각 iframe 스타일 설정 */
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: 1px solid #ccc; /* 각 작품 사이 구분선 (원치 않으면 none으로 변경) */
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="grid-container">
+        <iframe src="sample1/index.html" title="과제1"></iframe>
+
+        <iframe src="sample4/index.html" title="과제4"></iframe>
+
+        <iframe src="sample2/index.html" title="과제2"></iframe>
+
+        <iframe src="sample3/index.html" title="과제3"></iframe>
+    </div>
+
+</body>
+</html>
